@@ -1,3 +1,4 @@
+![Python Playwright Form Validation Tests](https://github.com/mscottcomp-commits/senior-qa-form-validation-framework/actions/workflows/python-playwright.yml/badge.svg)
 # Senior QA Form Validation Automation Framework
 
 This project is a Python, Playwright, and pytest automation framework that validates a custom QA contact form. It demonstrates form validation testing, negative testing, positive testing, responsive testing, HTML reporting, screenshot support, Page Object Model structure, and GitHub Actions CI/CD execution.
